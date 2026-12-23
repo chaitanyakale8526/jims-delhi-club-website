@@ -1,0 +1,1 @@
+This folder is reserved for licensed or owner-approved restaurant images. The current site uses clearly labelled illustrative stock images loaded from Unsplash URLs in the HTML files. Do not describe those images as actual Jim's Delhi Club food or premises.
